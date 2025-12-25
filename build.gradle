@@ -6,7 +6,7 @@ plugins {
 
 group = 'com.tistory.eclipse4j'
 version = '0.0.1-SNAPSHOT'
-description = 'spring-boot-3d-bin-packing'
+description = 'spring-boot-3d-packing'
 
 java {
     toolchain {
