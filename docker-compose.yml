@@ -1,0 +1,20 @@
+services:
+    vector-db-postgres:
+        image: pgvector/pgvector:pg17
+        container_name: myapp-vector-db-postgres
+        restart: always
+        ports:
+            - "5432:5432"
+        environment:
+            POSTGRES_DB: vector_db
+            POSTGRES_USER: vector
+            POSTGRES_PASSWORD: 1234!
+
+    redis:
+        image: redis
+        container_name: myapp-redis
+        restart: always
+        ports:
+            - "6379:6379"
+        platform: linux/arm64/v8
+
